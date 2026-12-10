@@ -1,0 +1,5 @@
+FROM /Users/kevinduranty/Desktop/Quera-formation/smo-finetuned-merged/Smo-Finetuned-Merged-135M-F16.gguf
+
+TEMPLATE """{{ .Prompt }}"""
+
+PARAMETER stop "<|im_end|>"
